@@ -2,7 +2,7 @@
 
 > ## 📌 当前状态
 >
-> **最新版** · 版本号见上方 Release 徽章
+正在更新8.53 更新完正版以后不再继续更新 QQ被恶意举报 服务器被攻击（盗取数据 封禁全部用户）实在无心继续
 >
 > | 项 | 值 |
 > | 下载 | [GitHub Releases](https://github.com/z91772524-ai/pojia-next/releases/latest) |

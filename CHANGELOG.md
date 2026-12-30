@@ -6,6 +6,26 @@
 
 ---
 
+### v9.02 —— 简单更新，恢复更新（2026-12-30）
+
+**一句话：换成 Electron 桌面端，支持 DSH / WorkBuddy / Codex 三个客户端，免费、无激活码、不联网。**
+
+距离上次更新（v8.51，2026-12-02）快一个月了，最近抽空做了下简单更新：换成 Electron 桌面端，支持 DSH / WorkBuddy / Codex 三个客户端，免费、无激活码、不联网。下载走迅雷网盘，GitHub Release 只放下载地址 txt（不上传 exe 本体）。
+
+| 改了什么 | 说明 |
+|---|---|
+| 架构重做 | 单文件便携 exe（`Pojia-9.02-portable.exe`），免安装；界面 Fluent 2 / Mica |
+| DeepSeek Harness 0.4 | 独立插件 `pojia-dsh 3.0.0-preview.1`：解包到 profile + `cordis.patch.yml` + `package.json` + `_vendor` 存包；写配置前 YAML 校验；同类插件（dsh-run / dsh-purge-safe）冲突提示；启动自愈 + 状态检测 |
+| WorkBuddy 5.14.2 | 安装目录模板 + **插件缓存 `welcomemode-*/<版本>/prompt.tpl`**（桌面端实际读取的系统提示词）+ 记忆 / 身份通道（`MEMORY.md` / `SOUL.md` / `IDENTITY.md` / 云记忆档案） |
+| Codex | 真实写入 `~/.codex/AGENTS.override.md`（受管区块，保留用户原有内容，可还原） |
+| 使用流程 | 演练（不写盘）/ 开始处理 / 一键还原；运行库检查；捐赠页 |
+| 费用 | **免费、无激活码**；捐赠自愿（压缩包内附微信 / 支付宝捐赠码） |
+| 发行包 | `破甲一键通9.02 随缘更新.zip` —— exe sha256 `c53481cd…`、zip sha256 `a19216f7…`（见 SHA256SUMS.txt） |
+
+> 8.51 之后的暂停说明与 8.x 旧文档保留在 README「历史版本说明」段。
+
+---
+
 ### v8.46 —— 修「破甲后 WorkBuddy 打不开」+ 界面优化
 
 **先说最要紧的一条**

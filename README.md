@@ -37,7 +37,7 @@
 | 运行环境 | Windows 10/11 x64，单个便携 exe，免安装、不写注册表、不装服务 |
 | 费用 | **免费，无激活码**；觉得好用可自愿捐赠（压缩包内「捐赠码」目录） |
 | 下载 | **迅雷网盘**：[pan.xunlei.com/s/VP55t1eBBnS0L-2RfY9zYc6RA1](https://pan.xunlei.com/s/VP55t1eBBnS0L-2RfY9zYc6RA1?pwd=xs8s) 提取码 `xs8s`（唯一渠道；[GitHub Releases](https://github.com/z91772524-ai/pojia-next/releases/latest) 只放一个下载地址 txt，不再上传 exe 本体） |
-| 压缩包 | `破甲一键通9.02 随缘更新.zip`（约 93 MB，内含 `Pojia-9.02-portable.exe` + 捐赠码 + 说明） |
+| 压缩包 | `破甲一键通9.02 随缘更新.zip`（约 93 MB，6 个文件：`先看这里-说明.txt` + `Pojia-9.02-portable.exe` + `捐赠码/` 4 个文件（两码、捐赠说明、一览页）） |
 
 ### ✨ 9.02 做了什么
 
@@ -53,7 +53,7 @@
 
 ```
 Pojia-9.02-portable.exe        sha256 c53481cdce24646a7ba2a02daa6273be32fa37e6e1bb7f6fe9b1dee66efbcf33
-破甲一键通9.02 随缘更新.zip     sha256 a19216f7163a61c29473b7aff9518631109c626cdc0a39f971176b19961a97ac
+破甲一键通9.02 随缘更新.zip     sha256 de1cc4311ce609d60d5bf518754128fd75095895386a30d8ac0a58dd1928f787
 ```
 完整清单见 [SHA256SUMS.txt](SHA256SUMS.txt)。
 

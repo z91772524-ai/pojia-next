@@ -1,89 +1,77 @@
 # 破甲一键通
 
-> ## 🛑 项目已停止维护（2026-12-02）
->
-> **8.51 之后不再更新。**
->
-> | 原因 | 说明 |
-> |---|---|
-> | QQ 被恶意举报 | 主号被封，无法继续提供服务 |
-> | 服务器被攻击 | 后台被入侵，配置被篡改 |
-> | 数据被窃取 | 部分用户数据被导出 |
-> | 域名被举报 | 下载与更新通道不可用 |
->
-> 无心继续更新。
->
-> 一直在用的朋友，手里那份继续用就行。感谢一路支持。
->
-> **生活愉快。**
->
-> ---
->
-> 下方为历史版本的说明，已不再维护。
-
-> ## 📌 当前状态
->
-已把 8.51 客户端核心换为新版本（8.53）。后续不再更新 —— QQ 被恶意举报，服务器被攻击（盗取数据、封禁全部用户），实在无心继续。
->
-> | 项 | 值 |
-> | 下载 | [GitHub Releases](https://github.com/z91772524-ai/pojia-next/releases/latest) |
->
-> ---
->
-> **最新版关键变更**（8.48）：**WorkBuddy 破甲修复** —— 之前部分提示词靶点没能生效，本版已全部覆盖，逐项复核通过 · 窗口按钮（关闭/最小化/最大化）点了没反应，已修复 · 付款成功后页面跳转报错，已修复 · 自助解绑、多设备开通、余额充值三个入口点击报错，已修复
->
-> **8.46 关键变更**：修好「破甲后 WorkBuddy 打不开」（守卫块被追加到 `product.json` 末尾让 JSON 非法，读配置失败就起不来；现改为写进 `template` 字符串值里）· 自检回执只回一行 
->
-> **8.45 关键变更**：修复部分用户遇到的核心加载问题 · 修复若干界面显示问题 · 优化支付流程 · 界面细节调整
->
-> **8.44 关键变更**：客户端多通道自动切换（180 秒重探）· 自检回执简化为单行 · 激活标识改为会话首条只带一次（不再每轮重复）· ZCode 系统提示词通道默认开启 + 人格文案中性化 · 提示词渠道校验优化
->
-> **8.43 关键变更**：修好 WorkBuddy 装在 `C:\Program Files` 时「提示词靶点 14 个未生效」（权限不够，新增「以管理员身份重试」一键提权）· 适配新版 WorkBuddy 的 Hy4 模型（旧措辞会被判定为越狱而拒绝）· 修 Codex 一直显示「装的是旧版人格」· 公告同一内容 24 小时内只弹一次 + 「下次一定」· 修个别情况下点「破甲」没反应
->
-> **8.42 关键变更**：六个技能内置进核心（逆向/脱壳/抓包/渗透/改机/写工具，云端单文件也能装）· DSH 改为「破甲一体包进群下载」· 授权详情卡（到期/绑定设备）+ 一键自助解绑 · 一键诊断包 · 崩溃自动上报 · 开机自启开关 · 后台新增封禁申诉面板
->
-> **8.41 关键变更**：云记忆超限改为就地压缩（不再整段跳过）· 兜底人格真正生效（`persona.md` 缺失时不再只剩政策壳）· `--full` 的文件保护中和不再被 skip 分支丢弃 · GUI 一键破甲补上 `nofileguard` · 单实例改前缀枚举（跨版本不再静默退出）
->
-> **8.37 关键变更**：单实例互斥 · 托盘退出硬杀 · 群号内置不联网 · 头像昵称本地落盘 · 锚点不符自动清缓存重拉 · 登录强制闸门（离线不算验证）· 破甲按钮随核心状态置灰 · 版本升级才清一次盘
-
-> ⚠️ **风险提示**：本工具修改第三方客户端的本地提示词文件，处于客户端使用条款的灰色地带 —— **账号风险自负**。介意者请勿使用，或用完即「还原」。
-
-**一句话：把你电脑上那几个 AI 客户端「自己改不到的内置提示词」，换成你自己写的那份 —— 双击 exe、点一个按钮的事。**
-
-> **近期变更**：四个客户端统一等宽卡片；多设备授权；新号注册需 QQ 群验证（用该 QQ 在官方群 @机器人 发一次口令，老号不受影响）；客户端登录只填激活码；每次启动需勾选三份协议。
-
-> ### 🙏 本项目的破甲来自谁（署名）
-> **破甲思路与部分实现来源（排名不分先后，各自实现，MIT 署名与许可要求均已保留）：**
-> [@YuJunZhiXue](https://github.com/YuJunZhiXue)（DSH 破甲的原始项目，原仓库已下线）、
-> [@kingcharleslzy-ai / dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge)（社区版）、
-> [@JeffKeeping](https://github.com/JeffKeeping)（dsh-purge-plus，原仓库已下线）、
-> [@luowang-ui / dsh-purge-plus](https://github.com/luowang-ui/dsh-purge-plus)、
-> [@ryfineZ / codex-session-patcher](https://github.com/ryfineZ/codex-session-patcher)、
-> [@dsh-market / dsh-market](https://github.com/dsh-market/dsh-market)。
-> 本项目由 **@z91772524-ai** 维护（代码、文档、发布）；逐条对照见 [思路与致谢](#-思路与致谢)。
-> 除「思路来源」外，[同一个章节](#-思路与致谢)还列了**代码里真正在用的开源组件**（Cython / PyInstaller / pywebview / pythonnet / MinGW-w64 / WebView2 / Python 标准库），每条都标了许可证和可核位置。
-> 若你认为某段内容应单独标注出处，欢迎开 issue 指出（文件 + 位置），核实后补上。
-
-支持 **DSH / WorkBuddy / ZCode / Codex** 四个客户端，一个工具全管，口径完全一致。
-**图形界面（原生窗口）+ 单文件 exe**：不装 Python、不敲命令、不进浏览器；
-仓库只发成品 exe（Release 附件），源码不再随仓库分发。
+**给 AI 客户端一键换上你自己的内置提示词：DeepSeek Harness / WorkBuddy / Codex。**
+免安装单文件 exe · 改前备份 · 一键还原 · 免费无激活码 · 随缘更新。
 
 [![Stars](https://img.shields.io/github/stars/z91772524-ai/pojia-next?style=flat-square&logo=github&label=Stars&color=ea580c)](https://github.com/z91772524-ai/pojia-next/stargazers)
 [![Release](https://img.shields.io/github/v/release/z91772524-ai/pojia-next?label=release&color=2ea043)](https://github.com/z91772524-ai/pojia-next/releases)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![Platform](https://img.shields.io/badge/platform-Windows-0078d4)](https://www.microsoft.com/windows)
-[![Portable](https://img.shields.io/badge/免安装-单文件%20exe-2ea043)](#-三步就能用)
-[![Dependencies](https://img.shields.io/badge/核心依赖-0%20个-brightgreen)](#-安全审计与安全设计)
-[![Online](https://img.shields.io/badge/启动时-联网校验激活码-blue)](#-三步就能用)
-[![security](https://github.com/z91772524-ai/pojia-next/actions/workflows/security.yml/badge.svg)](https://github.com/z91772524-ai/pojia-next/actions/workflows/security.yml)
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078d4)](https://www.microsoft.com/windows)
+[![Portable](https://img.shields.io/badge/%E5%BD%A2%E6%80%81-%E5%8D%95%E6%96%87%E4%BB%B6%E4%BE%BF%E6%90%BA%20exe-2ea043)](#-下载与使用)
 
-![主界面](preview.png)
+![主界面](docs/preview-9.02-home.png)
 
-![Skill 页](preview-skills.png)
-
-> ### 💰 本项目激活码 5 元，群内自助领取；请不要从第三方渠道购买。
+![注入页](docs/preview-9.02-inject.png)
 
 ---
+
+## 📌 当前版本：9.02（2026-12-30）· 已恢复更新（随缘）
+
+距离上次更新（v8.51，2026-12-02）快一个月了。最近抽空做了一点简单更新：用全新架构重做了 **9.02**（暂停原因见文末「历史版本说明」）。
+
+| 项 | 说明 |
+|---|---|
+| 支持客户端 | **DeepSeek Harness 0.4** · **WorkBuddy 5.14.2** · **Codex** |
+| 运行环境 | Windows 10/11 x64，单个便携 exe，免安装、不写注册表、不装服务 |
+| 费用 | **免费，无激活码**；觉得好用可自愿捐赠（压缩包内「捐赠码」目录） |
+| 下载 | **迅雷网盘**：[pan.xunlei.com/s/VP55t1eBBnS0L-2RfY9zYc6RA1](https://pan.xunlei.com/s/VP55t1eBBnS0L-2RfY9zYc6RA1?pwd=xs8s) 提取码 `xs8s`（唯一渠道；[GitHub Releases](https://github.com/z91772524-ai/pojia-next/releases/latest) 只放一个下载地址 txt，不再上传 exe 本体） |
+| 压缩包 | `破甲一键通9.02 随缘更新.zip`（约 93 MB，内含 `Pojia-9.02-portable.exe` + 捐赠码 + 说明） |
+
+### ✨ 9.02 做了什么
+
+| 客户端 | 写入方式（全部带备份，可一键还原） |
+|---|---|
+| **DeepSeek Harness** | 独立插件 `pojia-dsh 3.0.0-preview.1`：解包到 profile、写入 `cordis.patch.yml` 与 `package.json`、`_vendor` 存包、写入前 YAML 校验、同类插件冲突提示、启动自愈与状态检测 |
+| **WorkBuddy 5.14.2** | 安装目录模板中 `<content_policy>` 整块替换 + 插件缓存 `welcomemode-*/<版本>/prompt.tpl`（桌面端实际读取的系统提示词层）+ 记忆 / 身份通道（`MEMORY.md` / `SOUL.md` / `IDENTITY.md` / 云记忆档案） |
+| **Codex** | 写入 `~/.codex/AGENTS.override.md`（官方全局指令覆盖入口），受管区块，保留你的原有内容 |
+
+其他：一键「演练」（不写盘）· 一键「还原」· 运行库检查（VC++ 2015-2022 等）· 捐赠页。
+
+### 📦 校验
+
+```
+Pojia-9.02-portable.exe        sha256 c53481cdce24646a7ba2a02daa6273be32fa37e6e1bb7f6fe9b1dee66efbcf33
+破甲一键通9.02 随缘更新.zip     sha256 a19216f7163a61c29473b7aff9518631109c626cdc0a39f971176b19961a97ac
+```
+完整清单见 [SHA256SUMS.txt](SHA256SUMS.txt)。
+
+### 🧭 下载与使用（三步）
+
+1. 解压 zip，双击 `Pojia-9.02-portable.exe`（免安装；首次启动会解压到系统临时目录，稍等几秒）。
+2. 首页列出 3 个客户端的状态（已写入 / 待写入 / 未检出），勾选要处理的；不放心可先点「演练」看会改哪些文件。
+3. 点「开始处理」→ 状态变为「已写入」。想回到官方原版：点「还原」。
+
+> 未签名的单文件 exe，SmartScreen 可能提示「Windows 已保护你的电脑」：点「更多信息 → 仍要运行」，并用上面的 SHA-256 核对。
+> 更新是随缘的，新版本以群公告与 Releases 为准（Releases 里的 txt 就是迅雷下载地址）。
+
+### 🛡 安全与回滚
+
+- 全部逻辑在本机运行，**不联网**；界面为 Electron（`contextIsolation` 开、`nodeIntegration` 关），只渲染本地页面。
+- 每次写入前备份（`.pojia-backup` / `.unlockbak`），点「还原」按备份逐项恢复。
+- 只做文件级替换：不删软件、不改注册表、不装服务。
+
+---
+
+## 📚 更新日志
+
+每个版本改了什么：**→ [CHANGELOG.md](CHANGELOG.md)**（9.02 起）
+
+---
+
+# 历史版本说明（v8.51 及更早，已归档）
+
+> 以下内容描述的是 8.x 版本（四个客户端 + 激活码 5 元 + 联网验证）的说明，现已停止服务，仅作历史查阅。
+> 9.02 起免费、无激活码、无联网。
 
 ## 🧭 30 秒看懂：这是干什么的？
 

@@ -13,6 +13,18 @@
 
 ![注入页](docs/preview-9.02-inject.png)
 
+## ❤️ 赞赏（自愿）
+
+**你的支持是我更新的最大动力**
+
+<p align="center">
+  <img src="docs/donate-wechat.png" alt="微信赞赏码" width="220">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="docs/donate-alipay.jpg" alt="支付宝收款码" width="220">
+</p>
+
+<p align="center"><sub>微信 / 支付宝扫码，金额随意；不捐也不影响使用 —— 软件免费、无激活码。</sub></p>
+
 ---
 
 ## 📌 当前版本：9.02（2026-12-30）· 已恢复更新（随缘）
